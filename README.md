@@ -2,9 +2,15 @@
 
 <p align="center">An ad-free YouTube Music client for Android and Linux.</p>
 
+> [!NOTE]
+> **Muuusic has ended.** 0.2.0 is the last release. The apps keep working for as long as YouTube doesn't break them, but there won't be any more updates or fixes. I might come back to it someday, but don't count on it.
+>
+> Thanks to everyone who used it, tested it and translated it. The code stays here under GPL-3.0, so feel free to fork it.
+
 ## Features
 
 - No ads, no account needed
+- Optional YouTube Music sign-in for your home feed, playlists and likes
 - Background playback
 - Synced lyrics from LRCLIB, with a full-screen view and an optional translation line
 - Share lyrics as an image card
@@ -32,9 +38,7 @@ Everything is on [Releases](https://github.com/luzility/Muuusic/releases). Betas
 
 ## Translations
 
-Translations are done on [Weblate](https://hosted.weblate.org/engage/muuusic/). Pick your language there, or add a new one.
-
-[![Translation status](https://hosted.weblate.org/widget/muuusic/multi-auto.svg)](https://hosted.weblate.org/engage/muuusic/)
+Translations were done on Weblate. Thanks to everyone who helped.
 
 ## Building
 
